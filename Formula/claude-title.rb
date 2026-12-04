@@ -1,21 +1,21 @@
 class ClaudeTitle < Formula
   desc "Show Claude Code's status in the terminal tab title."
   homepage "https://github.com/tylerlaprade/claude-title"
-  version "0.1.21"
+  version "0.1.22"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tylerlaprade/claude-title/releases/download/v0.1.21/claude-title-aarch64-apple-darwin.tar.xz"
-      sha256 "175231d3960f01fd834678fdffe467344d9d196153e115085272d9d4e2e235ad"
+      url "https://github.com/tylerlaprade/claude-title/releases/download/v0.1.22/claude-title-aarch64-apple-darwin.tar.xz"
+      sha256 "ac5523012605ed95a3c658f6784aeb2d52f99c65d61a1ef1e4e0c81539f5293e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tylerlaprade/claude-title/releases/download/v0.1.21/claude-title-x86_64-apple-darwin.tar.xz"
-      sha256 "cf32c01122ff9b59fc00358e4f1b75b36ebbe66e07428d70980a84625a9e38d9"
+      url "https://github.com/tylerlaprade/claude-title/releases/download/v0.1.22/claude-title-x86_64-apple-darwin.tar.xz"
+      sha256 "30ca7eac9fefa94d2a2d384346055eecbf749b2a889f711e1d6183062743e488"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/tylerlaprade/claude-title/releases/download/v0.1.21/claude-title-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "966ec458e0766263e77bec23ebb8083ceffc959834bb61149fbde756251cdc90"
+      url "https://github.com/tylerlaprade/claude-title/releases/download/v0.1.22/claude-title-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7833f810ea17a81c80f6dbab71c96adc6511a26d2ad4d59f52dd435fb03cf31a"
     end
   end
   license "GPL-3.0-only"
